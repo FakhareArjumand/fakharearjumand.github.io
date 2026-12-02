@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://fakharearjumand.github.io/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://fakharearjumand.github.io/assets/radiusapp.png</image:loc>
+      <image:title>RadiusApp — Peer-to-Peer Campus Gear Network by Fakhar e Arjumand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://fakharearjumand.github.io/assets/zysof-erp.png</image:loc>
+      <image:title>ZYSOF Enterprises Cross-Platform Desktop ERP Suite</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://fakharearjumand.github.io/assets/tm-traders.png</image:loc>
+      <image:title>TM Traders Corporate Website and Desktop ERP</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://fakharearjumand.github.io/assets/dca-rms.png</image:loc>
+      <image:title>DCA RMS Windows Desktop Management Suite</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://fakharearjumand.github.io/assets/snapitee-analytics.png</image:loc>
+      <image:title>Snapitee E-Commerce GA4 and GTM Revenue Pipeline</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://fakharearjumand.github.io/assets/sonar-downloader.png</image:loc>
+      <image:title>Sonar Batch YouTube-to-Audio Desktop Studio</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://fakharearjumand.github.io/Fakhar_e_Arjumand_Resume.pdf</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
